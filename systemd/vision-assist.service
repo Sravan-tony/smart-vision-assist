@@ -1,0 +1,12 @@
+[Unit]
+Description=Smart Vision Assist
+After=sound.target
+
+[Service]
+User=pi
+WorkingDirectory=/home/pi/smart-vision-assist
+ExecStart=/home/pi/smart-vision-assist/.venv/bin/python assist.py
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
