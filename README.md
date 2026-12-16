@@ -4,8 +4,8 @@ A wearable Raspberry Pi that tells a blind user what's around them, where it is,
 
 ![Raspberry Pi](https://img.shields.io/badge/-Raspberry%20Pi-informational) ![Python](https://img.shields.io/badge/-Python-informational) ![OpenCV DNN](https://img.shields.io/badge/-OpenCV%20DNN-informational) ![MobileNet-SSD](https://img.shields.io/badge/-MobileNet--SSD-informational) ![Tesseract](https://img.shields.io/badge/-Tesseract-informational) ![Edge AI](https://img.shields.io/badge/-Edge%20AI-informational)
 
-![Demo](docs/demo.gif)
-<!-- TODO: record a 10–20 s demo and save it as docs/demo.gif -->
+<!-- TODO: record a 10–20 s demo, save it as docs/demo.gif, then add this line here:
+![Demo](docs/demo.gif) -->
 
 ## Overview
 Runs MobileNet-SSD on-device to recognise 20 everyday object classes and speaks short cues with direction ("person on your left", "car ahead, very close"). A single button gives on-demand control: press to hear everything in view, hold for 2 s to read text in front of the camera with OCR. Everything runs offline on the Pi and starts automatically on boot.
@@ -19,7 +19,7 @@ Runs MobileNet-SSD on-device to recognise 20 everyday object classes and speaks 
 
 ## Architecture
 ```mermaid
-flowchart LR
+flowchart TD
   C[Camera] --> N[MobileNet-SSD]
   N --> P[Position + proximity]
   P --> T[Speech throttle]
